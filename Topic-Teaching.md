@@ -3,10 +3,10 @@ During the off-season we set aside the last 30 minutes of a meeting each week fo
 # Scheduled topics
 
 - **September 27**: PID controllers (Sam)
-- **October 2**: GitHub project management tools (JasonE)
+- **October 2**: Git[Hub] concepts (JasonE)
 - **October 9**: OnShape sketches, parts, and assemblies (Cadel)
-- **October 18**: Power considerations for gearboxes and motors (Chris)
-- **October 23**: ???
+- **October 18**: Electronics primer (Alex)
+- **October 23**: Power considerations for gearboxes and motors (Chris)
 - **October 30**: Game analysis (Ryan)
 - **November 6**: ???
 - **November 13**: ???
@@ -18,10 +18,7 @@ During the off-season we set aside the last 30 minutes of a meeting each week fo
 
 # Topic ideas
 
-- GitHub workflow
-- Electronics primer
 - Field coordinate system
 - CAD->CAM->CNC workflow
 - Rapid design (Ryan)
 - CAD feature-based design (Chris)
-- Electronics primer (Alex)
