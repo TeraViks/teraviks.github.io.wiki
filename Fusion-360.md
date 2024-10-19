@@ -5,3 +5,6 @@ In most cases we use [OnShape](https://cad.onshape.com/)/[Fusion 360](https://ww
 - Enable cloud libraries in Fusion 360 (Preferences -> General -> Manufacturing -> Enable Cloud Libraries).
 
 All of the tools we use with the ShopSabre are in the cloud library, and there are working defaults configured for materials we have worked with in  past seasons. All of our previously manufactured parts remain available for reference/inspiration.
+
+Fusion CAM Knowledge
+- 5 degree ramps are fine for all materials we have dealt with thus far.
