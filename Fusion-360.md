@@ -9,5 +9,7 @@ All of the tools we use with the ShopSabre are in the cloud library, and there a
 
 Fusion CAM Knowledge
 - 5 degree ramps are fine for all materials we have dealt with thus far.
-- In drilling bottom height should be more than -0.01 inches, -0.03 should work, but be careful.
-- 
+- In drilling, bottom height offset should be (to fully get the flutes through the part). For.1968 more than -0.01 inches, -0.03 should work, but be 
+careful.
+- Default is -0.01 in
+- MAKE SURE YOU ARE ON THE TERAVIKES TEAM, NOT YOUR OWN.
