@@ -9,7 +9,7 @@ During the off-season we set aside the last 30 minutes of a meeting each week fo
 - **October 23**: Power considerations for gearboxes and motors (Chris)
 - **October 30**: Cutter physics, feeds & speeds (Jeff)
 - **November 6**: Game analysis (Ryan)
-- **November 13**: ???
+- **November 13**: Rapid design (Ryan)
 - **November 20**: ???
 - **November 27**: ???
 - **December 4**: ???
@@ -20,5 +20,4 @@ During the off-season we set aside the last 30 minutes of a meeting each week fo
 
 - Field coordinate system
 - CAD->CAM->CNC workflow
-- Rapid design (Ryan)
 - CAD feature-based design (Chris)
