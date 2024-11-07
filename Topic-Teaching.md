@@ -10,7 +10,7 @@ During the off-season we set aside the last 30 minutes of a meeting each week fo
 - **October 30**: Cutter physics, feeds & speeds (Jeff)
 - **November 6**: Game analysis (Ryan)
 - **November 13**: Rapid design (Ryan)
-- **November 20**: ???
+- **November 20**: Coordinates, orientation, & quaternions (Jason)
 - **November 27**: ???
 - **December 4**: Rapid design (Ryan)
 - **December 11**: ???
@@ -18,6 +18,6 @@ During the off-season we set aside the last 30 minutes of a meeting each week fo
 
 # Topic ideas
 
-- Field coordinate system
+- Coordinates,  & quaternions
 - CAD->CAM->CNC workflow
 - CAD feature-based design (Chris)
