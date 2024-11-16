@@ -11,9 +11,8 @@ During the off-season we set aside the last 30 minutes of a meeting each week fo
 - **November 6**: Game analysis (Ryan)
 - **November 13**: Rapid design (Ryan)
 - **November 20**: CAD feature-based design (Chris)
-- **November 27**: Units, coordinates, orientation, & quaternions (Jason)
 - **December 4**: Rapid design (Ryan)
-- **December 11**: ???
+- **December 11**: Units, coordinates, orientation, & quaternions (Jason)
 - **December 18**: ???
 
 # Topic ideas
