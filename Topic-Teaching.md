@@ -13,7 +13,7 @@ During the off-season we set aside the last 30 minutes of a meeting each week fo
 - **November 20**: CAD feature-based design (Chris)
 - **December 4**: Rapid design (Ryan)
 - **December 11**: Rapid design (Ryan)
-- **December 18**: Units, coordinates, orientation, & quaternions (Jason)
+- **December 18**: Units, coordinates, orientation, & quaternions (JasonE)
 
 # Topic ideas
 
