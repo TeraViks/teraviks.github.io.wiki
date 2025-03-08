@@ -1,14 +1,34 @@
 ## Operator Controller
-Intake (start motor): Left Joy and X <br>
-Automatic intake (move elevator and intake coral): X <br>
-Eject (start motor): Y <br>
+Automatic Coral intake (start handler, move crane, drive): X <br>
+Manual Coral Intake (start handler): B <br>
+Eject (start handler): Y <br>
 <br>
-Algae intake (start motor): Left arrow on D-pad <br>
-Automatic algae intake (move elevator and intake algae): Up or down arrow <br>
+Algae Intake High (start handler, move crane, drive): Up arrow on D-pad <br>
+Algae Intake Low (start handler, move crane, drive): Down arrow on D-pad <br>
+Place Algae in Processor (move crane, drive) Left arrow on D-pad <br>
 <br>
 Level one: A <br>
 Level two: Back <br>
 Level three: Start <br>
 <br>
 Automatic placement (move elevator and place): Left or Right bumper (A and B) and corresponding elevator level <br>
+<br>
+Climber Extend (start climber): Left trigger <br>
+Climber Retract (start climber): Right trigger <br>
+
+## Current Operator Controller Bindings 3/8/25
+Coral Intake (start handler, move crane to right position): X <br>
+Manual Intake (start handler): B <br>
+Eject (start handler): Y <br>
+<br>
+Algae intake high (start handler, move crane to right position): Up on D-pad <br>
+Algae intake low (start handler, move crane to right position): Down on D-pad <br>
+<br>
+Level one: A <br>
+Level two: Back <br>
+Level three: Start <br>
+Crane home: Right Bumper <br>
+
+
+
 
