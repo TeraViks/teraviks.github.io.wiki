@@ -1,4 +1,4 @@
-## Operator Controller
+# Final Operator Controls
 Automatic Coral intake (start handler, move crane, drive): X <br>
 Manual Coral Intake (start handler): B <br>
 Eject (start handler): Y <br>
@@ -16,7 +16,7 @@ Automatic placement (move elevator and place): Left or Right bumper (A and B) an
 Climber Extend (start climber): Left trigger <br>
 Climber Retract (start climber): Right trigger <br>
 
-## Current Operator Controller Bindings 3/8/25
+## Current Operator Controls 3/8/25
 Coral Intake (start handler, move crane to right position): X <br>
 Manual Intake (start handler): B <br>
 Eject (start handler): Y <br>
@@ -28,6 +28,21 @@ Level one: A <br>
 Level two: Back <br>
 Level three: Start <br>
 Crane home: Right Bumper <br>
+
+
+# Current Drive Controls as of 3/8/25
+Robot Relative Mode: Left Joystick button (Use back left button of controller) <br>
+Slow Mode: Right Bumper <br>
+Face Reef: Y <br>
+Face Coral Station: X <br>
+
+## Driver Controls Not Currently Implemented or Tested
+Face Processor: A <br>
+Drive to Coral Station slots:
+ - Two: Left on D-pad <br>
+ - Five: Up on D-pad <br>
+ - Eight: Right on D-pad <br>
+
 
 
 
