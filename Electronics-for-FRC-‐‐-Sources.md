@@ -10,7 +10,7 @@ Of YT videos made by teams, the 'Summer' series by Dirty Mechanics (3932 mentors
 These two from Dirty Mechanics are included (#20 & 19) in this mix-tape 'FRC Electronics' playlist.<br>
 [https://www.youtube.com/watch?v=fiwsPt0FBy0&list=PLd1tZ6B2NuD1_8ZL_yAbYXz72bAoU7MfC](url)<br>
 Also worth watching on that playlist: #3, #4 (excellent, from Boise's TeamTators 2122), #6 (excellent), #18. Others should be skipped.<br> 
-#6 (above) comes from Spectrum 3857, and their own playlist of tutorials has more that are very good: #49, Battery Tutorial, and the most recent on Control Loop principles, #58. Other good ones are on mechanics, coding, Romi, Onshape, etc.:<br>
+#6 (above) comes from Spectrum 3847, and their own playlist of tutorials has more that are very good: #49, Battery Tutorial, and the most recent on Control Loop principles, #58. Other good ones are on mechanics, coding, Romi, Onshape, etc.:<br>
 [https://www.youtube.com/playlist?list=PLTocT0DivsNmcs4Mm6pbKHTR6uqIxQsqW](url)<br>
 
 Many video suggestions have been posted on our Discord server -- Programming, Mechanical, Electrical, and General channels. FRC technology is constantly evolving, so videos from the last 2-3 years will be most relevant. If you find any outstanding ones, just Edit this topic and add them.
