@@ -14,7 +14,9 @@ To build bots so that Power and Control work together properly, and for us to so
 
 **Principles of Control System** -- controlling things with electrical signals: actuator / sensor / feedback (open-loop vs. closed-loop using PID). Analog vs. Digital coded info, serial data protocol, PWM (pulse wave modulation) used for both power AND control). 
 
-*Learning basic concepts listed here (skipped over in FRC docs and most videos), will allow you to understand how components of the Power and Control systems actually work on robot hardware -- and they're at the core of just about every aspect of science and engineering tech today]*
+`      -----------------------------------------------------------------------------`
+
+*Learning basic concepts listed here (skipped over in FRC docs and most videos), will allow you to understand how components of the Power and Control systems actually work on robot hardware -- and they're at the core of just about every aspect of science and engineering tech today*
 
 **Power to the ~~People~~ Actuators** -- mechanisms that do physical work, requiring significant Power -- primarily DC motors. Motor types: brushed, brushless, compare design, why teams prefer brushless. Why motor controller needed, input signal (PWM vs. CAN), pulsed output (+/-) to motor, compare brushed / brushless controller. When you don't need a controller. Calculating power requirement / gearing for a known load, reading motor performance chart. Other possible Actuators: pneumatic cylinder, Pneumatic Control Module, solenoid valve. Electro-magnet. Servo.
 
