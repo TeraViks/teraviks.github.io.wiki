@@ -5,7 +5,7 @@
 [github.com/first4513/robot-manual](url) [find downloadable PDF in 'files' folder]<br>
 or download the PDF directly from this link<br>
 [first4513.github.io/pdfs/robot-manual.pdf](url)<br>
-   -- new Fall '24, still a work in progress, and a bit rough, this large ebook has sections on every aspect of FRC design, build, and coding (Java), starting with basic principles, mechanics, electronics, odometry. Some sections then go into advanced engineering details, game strategy ... info you won't find elsewhere. From README.md:<br>
+   -- new Fall '24, still a work in progress, and a bit rough, this large ebook has sections on every aspect of FRC design, build, and coding (Java), starting with basic principles, mechanics, electronics, odometry. Later sections expand on engineering designs, game strategy ... info you won't find elsewhere. From README.md:<br>
 > A manual for FRC robots. The intent of this manual is to provide a theoretical background for understanding some to [sic] the math and science used in FRC robots with a focus on software. This goes beyond just how to use the WPI APIs to build a working robot, but to give some understanding about what the APIs are doing and why.
 
 [docs.wpilib.org/en/stable/docs/zero-to-robot/](url)introduction.html<br>
