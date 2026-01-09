@@ -22,11 +22,10 @@ or download the PDF directly from<br>
 [first4513.github.io/pdfs/robot-manual.pdf](url)<br>
 Posted to web Fall '24, a work 'in progress' theoretically, this large ebook has sections on every aspect of FRC design, build, and coding (Java, unusually structured). Discusses robot reference frames, how kinematics, odometry, IMU navigation, and visual cue processing collectively work for autonomous path-following -- info I've not seen in beginner-friendly form elsewhere. [you can safely ignore his multi-page diversion about Quaternions; Java code keeps them hidden from the user]<br>
 
-***FRC-teaching YT videos*** about the full range of needed skills probably number in the hundreds, but few are high-quality AND up to date. An exception is Spectrum 3847's Trainings series started in 2020 and added-to ever since:<br>
+***FRC-teaching YT videos*** about the full range of needed skills probably number in the hundreds, but few are high-quality AND up to date. An exception is Spectrum 3847's Trainings series, which they began posting in 2020 and have updated a lot since then:<br>
 [https://www.youtube.com/playlist?list=PLTocT0DivsNmcs4Mm6pbKHTR6uqIxQsqW](url)<br>
-These are well above average quality and cover a wide range of important topics. Can be pretty long, and for some, viewing at higher speed will be more engaging.
 
-We'd like to add more very high quality videos here. TeraViks team members can Edit this list and add url's to it, hopefully they have:
+We'd like to add more high quality videos here. TeraViks team members can Edit this list and add url's to it, hopefully they have:
 - experienced, knowledgeable instructor
 - efficient pacing (not boring, not rushed) 
 - good sound and graphics
